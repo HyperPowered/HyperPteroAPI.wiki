@@ -66,7 +66,7 @@ public class Main {
 ### Criando um usuário
 Para criar um usuário, você precisará chamar a função "createUser", passando o builder de usuário, que retorna um CompletableFuture, do tipo Json, que é a resposta da request.
 <p><b>⚠️ATENÇÃO</b></p>
-<p>Ao criar builder, lembre de setar o valor em todos os parametros, pois, caso deixe algum nulo, poderá resultar em execessões.</p>
+<p>Ao criar um builder, lembre-se de setar o valor em todos os parametros, pois, caso deixe algum nulo, poderá resultar em execessões.</p>
 
 ```java
 public class Main {
